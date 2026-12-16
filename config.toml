@@ -1,0 +1,31 @@
+# Configuración de las alertas. Cambia los números y guarda: la próxima revisión ya los usa.
+# Los precios van en dólares, sin $ y sin puntos de miles (escribe 100000, no 100.000).
+# Para decimales usa punto: 0.5
+
+# Avisar cuando una moneda suba o baje más de este porcentaje en 24 horas.
+cambio_24h = 5
+
+# Mientras una moneda siga moviéndose fuerte, no repetir su aviso de 24 h antes de estas horas.
+horas_entre_avisos_24h = 6
+
+# Si el precio rebota alrededor de un nivel, no avisar ese mismo nivel otra vez antes de estos minutos.
+minutos_entre_avisos_nivel = 30
+
+
+# Monedas a vigilar: SÍMBOLO = "id en CoinGecko"
+# (el id es el final de la dirección de la moneda en coingecko.com, por ejemplo coingecko.com/es/monedas/solana)
+[monedas]
+BTC = "bitcoin"
+ETH = "ethereum"
+SOL = "solana"
+
+# Precios que quieres vigilar. Te avisa cuando el precio los cruce, hacia arriba o hacia abajo.
+# Puedes poner los que quieras por moneda, separados por coma. Estos son ejemplos: pon los tuyos.
+[niveles]
+BTC = [40000, 50000]
+ETH = [1200, 1500]
+SOL = [50, 60]
+
+# (Opcional) Un porcentaje de 24 h distinto para alguna moneda. Quita el # para usarlo.
+[cambio_24h_por_moneda]
+# SOL = 8
